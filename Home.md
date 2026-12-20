@@ -4,6 +4,10 @@
 
 ### Shared Space
 
+<p align="center">
+  <img width="400" alt="Shared Space Logo" src="https://github.com/user-attachments/assets/b979a5d2-36d3-4227-90db-143b509ced72" />
+</p>
+
 ## Table of Contents
 
 - [Overview](Home)
